@@ -1,0 +1,71 @@
+# Exclusions for `vercel --prod`. The CLI uploads the whole working
+# directory, so every file not excluded here is PUBLISHED at sportechru.com.
+#
+# Do NOT use a whitelist (`*` + `!pattern`): directory re-inclusion silently
+# drops סרטונים/ and every video 404s. Do NOT use broad globs like IMG_* or
+# *.PNG: the site references `IMG_3706 2.PNG` and the *_grey.png team photos,
+# and the filesystem is case-insensitive so *.PNG also matches *.png.
+#
+# Regenerate after adding files: ask Claude to re-derive from index.html.
+
+# video masters — 1GB of HEVC originals, superseded by the .mp4 files
+סרטונים/*.mov
+
+# working material, never part of the site
+onepager/
+חברות/
+צוות/
+_cand/
+.claude/
+.DS_Store
+
+# unreferenced root files (drafts, test crops, screenshots, old logos)
+/.DS_Store
+/.gitignore
+/IMG_4621.jpg
+/IMG_4667.PNG
+/IMG_4668.PNG
+/IMG_5689.jpg
+/Sport Tech & Wellness Club.pdf
+/download (1).png
+/download (2).png
+/download (6).png
+/download.png
+/logo_binenfit_b.png
+/logo_binenfit_test.png
+/logo_sylvan.png
+/new - arbox.png
+/new - reflect.jpeg
+/new 2.png
+/new 3.jpeg
+/new 5.jpeg
+/new blazepod.png
+/new.jpeg
+/new1.png
+/new1_nobg.png
+/photo_0.jpeg
+/photo_1.png
+/photo_2.png
+/photo_3.png
+/photo_3_nobg.png
+/photo_3_white.png
+/photo_4.jpeg
+/photo_4_nobg.png
+/photo_4_white.png
+/photo_5.png
+/presentation.html
+/test_crop.jpg
+/test_q1.jpg
+/test_q2.jpg
+/test_q3.jpg
+/test_q4.jpg
+/build.py
+/check_site.py
+/add_company.py
+/companies.json
+/reconcile.py
+/syllabus.json
+/aliases.json
+
+# agent instructions, never part of the site
+agent/

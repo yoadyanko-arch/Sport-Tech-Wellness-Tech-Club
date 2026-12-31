@@ -2,9 +2,20 @@
 .DS_Store
 **/.DS_Store
 
-# Heavy media — uploaded straight to Vercel by `vercel --prod`, too large for the repo
-סרטונים/
+# Video masters stay local. The web-ready .mp4 files ARE tracked: the cloud agent and
+# the GitHub deploy need them, and without them every video on the site would 404.
+סרטונים/*
+!סרטונים/*.mp4
 חברות/
+צוות/
+
+# Private: agent instructions, ids and club data. This repository is public.
+agent/
+onepager/
+syllabus.json
+aliases.json
+reconcile.py
+__pycache__/
 
 # Working files
 test_*.jpg

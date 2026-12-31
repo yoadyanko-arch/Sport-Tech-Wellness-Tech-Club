@@ -1,0 +1,418 @@
+{
+  "_comment": "Source of truth for the Partners section. Edit here, then run: python3 build.py",
+  "_order": "Array order is the order of the cards on the page.",
+  "companies": [
+    {
+      "key": "wsc",
+      "card": {
+        "en": "WSC Sports",
+        "he": "WSC Sports"
+      },
+      "name": {
+        "en": "WSC Sports",
+        "he": "WSC Sports"
+      },
+      "desc": {
+        "en": "AI platform that uses computer vision to automatically generate personalized sports highlights and content at scale. Trusted by leading broadcasters and sports organizations worldwide.",
+        "he": "פלטפורמת AI המשתמשת בראייה ממוחשבת ליצירה אוטומטית של תקצירי ספורט מותאמים אישית בקנה מידה גדול. מהימנה על-ידי גופי שידור וארגוני ספורט מובילים ברחבי העולם."
+      },
+      "logo": "logo_wsc.svg",
+      "alt": "WSC Sports",
+      "url": "https://wsc-sports.com",
+      "speaker": "Itai Kaplan — Director of Product Management GenAI",
+      "video": "סרטונים/wsc.mp4",
+      "session": null
+    },
+    {
+      "key": "scores365",
+      "card": {
+        "en": "365Scores",
+        "he": "365Scores"
+      },
+      "name": {
+        "en": "365Scores",
+        "he": "365Scores"
+      },
+      "desc": {
+        "en": "Sports data platform delivering real-time scores, stats, and personalized notifications to millions of fans worldwide. A global leader in sports media technology, headquartered in Israel.",
+        "he": "פלטפורמת ספורט-דאטה המספקת ניקוד בזמן אמת, סטטיסטיקות ועדכונים מותאמים אישית למיליוני אוהדים ברחבי העולם. מובילה גלובלית בטכנולוגיית מדיה ספורט, ממוקמת בישראל."
+      },
+      "logo": "logo_365scores.png",
+      "alt": "365Scores",
+      "url": "https://www.365scores.com",
+      "speaker": "Eidan Luzki — Product Marketing &amp; Brand Manager",
+      "video": "סרטונים/365scores.mp4",
+      "session": null
+    },
+    {
+      "key": "pixellot",
+      "card": {
+        "en": "Pixellot",
+        "he": "Pixellot"
+      },
+      "name": {
+        "en": "Pixellot",
+        "he": "Pixellot"
+      },
+      "desc": {
+        "en": "AI-powered automated sports filming platform that produces broadcast-quality video without camera crews. Used by thousands of venues worldwide to capture, stream, and analyze sports events.",
+        "he": "פלטפורמת צילום ספורט אוטומטית מבוססת AI המייצרת וידאו באיכות שידור ללא צוותי צלמים. בשימוש אלפי מתקנים ברחבי העולם לצילום, שידור וניתוח אירועי ספורט."
+      },
+      "logo": "logo_pixellot.svg",
+      "alt": "Pixellot",
+      "url": "https://www.pixellot.tv",
+      "speaker": "Gal Oz — CTO &amp; Co-Founder",
+      "video": "סרטונים/pixellot 2.mp4",
+      "session": null
+    },
+    {
+      "key": "playermaker",
+      "card": {
+        "en": "PlayerMaker",
+        "he": "PlayerMaker"
+      },
+      "name": {
+        "en": "PlayerMaker",
+        "he": "PlayerMaker"
+      },
+      "desc": {
+        "en": "Wearable IoT sensor platform for football players that tracks movement and performance in real time. Provides coaches and clubs with data-driven insights to improve player development and prevent injuries.",
+        "he": "פלטפורמת חיישני IoT ניתנת ללבישה לשחקני כדורגל, עוקבת אחר תנועה וביצועים בזמן אמת. מספקת למאמנים ולמועדונים תובנות מבוססות נתונים לשיפור פיתוח השחקנים ומניעת פציעות."
+      },
+      "logo": "logo_playermaker.svg",
+      "alt": "PlayerMaker",
+      "url": "https://www.playermaker.com",
+      "speaker": "Guy Aharon — CEO &amp; Co-Founder",
+      "video": "סרטונים/playermaker.mp4",
+      "session": null
+    },
+    {
+      "key": "liveu",
+      "card": {
+        "en": "LiveU",
+        "he": "LiveU"
+      },
+      "name": {
+        "en": "LiveU",
+        "he": "LiveU"
+      },
+      "desc": {
+        "en": "Global leader in live video transmission technology used by broadcasters, news teams, and sports organizations. Enables reliable, high-quality live streaming from any location in the world.",
+        "he": "מוביל עולמי בטכנולוגיית שידור וידאו חי, בשימוש גופי שידור, צוותי חדשות וארגוני ספורט. מאפשר שידור חי אמין ואיכותי מכל מקום בעולם."
+      },
+      "logo": "logo_liveu.svg",
+      "alt": "LiveU",
+      "url": "https://www.liveu.tv",
+      "speaker": "Ronen Artman — VP Marketing",
+      "video": "סרטונים/liveu.mp4",
+      "session": null
+    },
+    {
+      "key": "welltech",
+      "card": {
+        "en": "Welltech Ventures",
+        "he": "Welltech Ventures"
+      },
+      "name": {
+        "en": "Welltech Ventures",
+        "he": "Welltech Ventures"
+      },
+      "desc": {
+        "en": "Venture capital fund dedicated to investing in health and wellness technology startups. Identifies and backs early-stage companies building the future of preventive health and personal wellbeing.",
+        "he": "קרן הון-סיכון ייעודית המשקיעה בסטארט-אפים בתחום טכנולוגיית הבריאות והוולנס. מזהה ומממנת חברות בשלבים מוקדמים הבונות את עתיד הבריאות המונעת ורווחה אישית."
+      },
+      "logo": "logo_welltech.svg",
+      "alt": "Welltech Ventures",
+      "url": "https://www.welltechventures.com",
+      "speaker": "Amir Alroi — Co-Founder",
+      "video": "סרטונים/welltech.mp4",
+      "session": null
+    },
+    {
+      "key": "reflect",
+      "card": {
+        "en": "Reflect",
+        "he": "Reflect"
+      },
+      "name": {
+        "en": "Reflect",
+        "he": "Reflect"
+      },
+      "desc": {
+        "en": "Personal development app that uses color-coded self-feedback to help users build self-awareness, track mood, and improve focus and performance over time.",
+        "he": "אפליקציית פיתוח אישי המשתמשת במשוב עצמי קוד-צבעוני לעזרת המשתמשים לבנות מודעות עצמית, לעקוב אחר מצב הרוח ולשפר ריכוז וביצועים לאורך זמן."
+      },
+      "logo": "logo_reflect.svg",
+      "alt": "Reflect",
+      "url": "https://www.meetreflect.com",
+      "speaker": "Noga Sapir — Founder &amp; CEO",
+      "video": "סרטונים/reflect.mp4",
+      "session": null
+    },
+    {
+      "key": "colosseum",
+      "card": {
+        "en": "Colosseum",
+        "he": "Colosseum"
+      },
+      "name": {
+        "en": "Colosseum",
+        "he": "Colosseum"
+      },
+      "desc": {
+        "en": "Sports innovation hub in Israel connecting startups, enterprises, and organizations shaping the future of sport. A physical and community platform that accelerates collaboration across the sports-tech ecosystem.",
+        "he": "מרכז חדשנות ספורט בישראל המחבר סטארט-אפים, חברות וארגונים המעצבים את עתיד הספורט. פלטפורמה פיזיקלית וקהילתית המאיצה שיתוף פעולה בתוך מערכת האקולוגית של ספורט-טק."
+      },
+      "logo": "logo_colosseum.png",
+      "alt": "Colosseum",
+      "url": "https://www.colosseumsport.com",
+      "speaker": "Oran Simanian — Founder &amp; CEO",
+      "video": "סרטונים/colosseum.mp4",
+      "session": null
+    },
+    {
+      "key": "blazepod",
+      "card": {
+        "en": "Blazepod",
+        "he": "Blazepod"
+      },
+      "name": {
+        "en": "BlazePod",
+        "he": "BlazePod"
+      },
+      "desc": {
+        "en": "Interactive reaction training system using smart light pods to develop athletic performance, agility, and cognitive speed. Used by professional athletes, sports teams, and training facilities worldwide.",
+        "he": "מערכת אימון תגובה אינטראקטיבית המשתמשת בכפפות אור חכמות לפיתוח ביצועים אתלטיים, זריזות ומהירות קוגניטיבית. בשימוש ספורטאים מקצוענים, קבוצות ספורט ומתקני אימון ברחבי העולם."
+      },
+      "logo": "logo_blazepod.svg",
+      "alt": "Blazepod",
+      "url": "https://www.blazepod.com",
+      "speaker": "Yaron Shrim — Blazepod Israel &amp; BD<br>Simon Jacobs — Head of Education &amp; Professional Development",
+      "video": "סרטונים/blazepod.mp4",
+      "session": null
+    },
+    {
+      "key": "playsight",
+      "card": {
+        "en": "Playsight",
+        "he": "Playsight"
+      },
+      "name": {
+        "en": "PlaySight",
+        "he": "PlaySight"
+      },
+      "desc": {
+        "en": "AI-powered smart camera platform that enables live streaming and advanced performance analysis for sports teams and venues. Turns any facility into a professional broadcast and analytics hub.",
+        "he": "פלטפורמת מצלמות חכמות מבוססת AI המאפשרת שידור חי וניתוח ביצועים מתקדם לקבוצות ספורט ומתקנים. הופכת כל מתקן למרכז שידור ואנליטיקה מקצועי."
+      },
+      "logo": "logo_playsight.png",
+      "alt": "Playsight",
+      "url": "https://www.playsight.com",
+      "speaker": "Chen Shachar — Co-Founder &amp; CEO",
+      "video": "סרטונים/playsight.mp4",
+      "session": null
+    },
+    {
+      "key": "onescrin",
+      "card": {
+        "en": "OneScrin",
+        "he": "OneScrin"
+      },
+      "name": {
+        "en": "OneScrin",
+        "he": "OneScrin"
+      },
+      "desc": {
+        "en": "AI-powered visual coaching platform that provides real-time feedback on screen usage habits in school and workplace environments. Helping individuals and organizations build healthier digital behaviors.",
+        "he": "פלטפורמת אימון ויזואלי מבוססת AI המספקת משוב בזמן אמת על הרגלי שימוש במסך בסביבות בית-ספר ועבודה. עוזרת לאנשים וארגונים לבנות התנהגויות דיגיטליות בריאות יותר."
+      },
+      "logo": "logo_onescrin.svg",
+      "alt": "OneScrin",
+      "url": "https://www.onescrin.com",
+      "speaker": "Dror Briger — CRO &amp; Founding Team",
+      "video": "סרטונים/onescrin.mp4",
+      "session": null
+    },
+    {
+      "key": "arbox",
+      "card": {
+        "en": "Arbox",
+        "he": "Arbox"
+      },
+      "name": {
+        "en": "Arbox",
+        "he": "Arbox"
+      },
+      "desc": {
+        "en": "All-in-one management platform for gyms, fitness studios, and wellness businesses. Handles memberships, scheduling, payments, and client communication in a single system.",
+        "he": "פלטפורמת ניהול כל-בחד לחדרי כושר, סטודיות כושר ועסקי וולנס. מטפלת במנויים, לוח זמנים, תשלומים ותקשורת עם לקוחות במערכת אחת."
+      },
+      "logo": "logo_arbox.png",
+      "alt": "Arbox",
+      "url": "https://www.arbox.co.il",
+      "speaker": "Ron Lev — Co-Founder &amp; COO<br>Omer Shiloni — VP Growth",
+      "video": "סרטונים/arbox.mp4",
+      "session": null
+    },
+    {
+      "key": "binenfit",
+      "card": {
+        "en": "Binenfit",
+        "he": "Binenfit"
+      },
+      "name": {
+        "en": "Binenfit",
+        "he": "Binenfit"
+      },
+      "desc": {
+        "en": "Boutique fitness studio community in Tel Aviv offering functional training, pilates reformer, yoga, and high-intensity classes. Built around the idea that fitness is a social experience — members join a family, not just a gym.",
+        "he": "קהילת סטודיו כושר בוטיק בתל אביב המציעה אימון פונקציונלי, פילאטיס רפורמר, יוגה ואימונים עצימים. בנויה סביב הרעיון שכושר הוא חווייה חברתית — חברים מצטרפים למשפחה, לא רק לחדר כושר."
+      },
+      "logo": "logo_binenfit.png",
+      "alt": "Binenfit",
+      "url": "https://binenfit.co.il",
+      "speaker": "Liran Binenfeld",
+      "video": "סרטונים/binenfit.mp4",
+      "session": null
+    },
+    {
+      "key": "easycoach",
+      "card": {
+        "en": "EasyCoach",
+        "he": "EasyCoach"
+      },
+      "name": {
+        "en": "EasyCoach",
+        "he": "EasyCoach"
+      },
+      "desc": {
+        "en": "Unified software platform for football organizations that integrates operations, coaching, payments, medical, scouting, and analytics in one system. Designed for clubs, academies, and national federations to manage their entire ecosystem.",
+        "he": "פלטפורמת תוכנה מאוחדת לארגוני כדורגל, המשלבת ניהול, אימון, תשלומים, רפואה, סקאוטינג ואנליטיקה במערכת אחת. מיועדת למועדונים, אקדמיות ופדרציות לאומיות לניהול מלא של הארגון."
+      },
+      "logo": "logo_easycoach.svg",
+      "alt": "EasyCoach",
+      "url": "https://www.easycoach.club",
+      "speaker": "Gabi Barzilay",
+      "video": "סרטונים/easycoach.mp4",
+      "session": null
+    },
+    {
+      "key": "ibrain",
+      "card": {
+        "en": "i-BrainTech",
+        "he": "i-BrainTech"
+      },
+      "name": {
+        "en": "i-BrainTech",
+        "he": "i-BrainTech"
+      },
+      "desc": {
+        "en": "Neuroscience-based visualization training platform that uses brain impulses to control a video game, enabling athletes to improve mental performance, recover from injuries, and develop cognitive and tactical skills without physical strain.",
+        "he": "פלטפורמת אימון ויזואליזציה מבוססת נוירו-מדע המשתמשת בגלי מוח לשליטה במשחק וידאו, ומאפשרת לספורטאים לשפר ביצועים מנטליים, להתאושש מפציעות ולפתח כישורים קוגניטיביים ותקטיים ללא מאמץ פיזי."
+      },
+      "logo": "logo_ibrain.svg",
+      "alt": "i-BrainTech",
+      "url": "https://www.i-brain.tech",
+      "speaker": "Yoav Zamir — Co-Founder &amp; CTO",
+      "video": "סרטונים/ibrain.mp4",
+      "session": null
+    },
+    {
+      "key": "fivefingers",
+      "card": {
+        "en": "5 Fingers",
+        "he": "5 אצבעות"
+      },
+      "name": {
+        "en": "5 Fingers",
+        "he": "5 אצבעות"
+      },
+      "desc": {
+        "en": "Israeli social-educational movement that uses sport to build mental resilience, values, and leadership in youth aged 12–20, reaching thousands of participants since 2014. Runs training groups across the country and a pre-military academy in Zikhron Yaakov, alongside 5ED — the digital platform bringing its coaching method to youth organizations.",
+        "he": "תנועה חברתית-חינוכית ישראלית המשתמשת בספורט לבניית חוסן מנטלי, ערכים ומנהיגות בקרב בני נוער בגילאי 12–20, עם אלפי משתתפים מאז 2014. מפעילה קבוצות אימון ברחבי הארץ ומכינה קדם-צבאית בזכרון יעקב, לצד 5ED — הפלטפורמה הדיגיטלית שמביאה את שיטת האימון שלה לארגוני נוער."
+      },
+      "logo": "logo_5fingers.png",
+      "alt": "5 Fingers",
+      "url": "https://5fingers.org.il",
+      "speaker": "Elad Raz — Founder of 5ED, the 5 Fingers digital platform",
+      "video": "סרטונים/5fingers.mp4",
+      "session": {
+        "cohort": 3,
+        "n": 2
+      }
+    },
+    {
+      "key": "vertex",
+      "card": {
+        "en": "Vertex",
+        "he": "Vertex"
+      },
+      "name": {
+        "en": "Vertex Sports Center",
+        "he": "Vertex Sports Center"
+      },
+      "desc": {
+        "en": "Sports performance centre that combines laboratory testing with individually tailored training programmes, helping athletes develop their athletic capabilities. Works with athletes from every sport, covering performance, rehabilitation and recovery under one roof.",
+        "he": "מרכז לשיפור ביצועים בספורט המשלב בדיקות מעבדה ואימונים מותאמים אישית, כדי לעזור לספורטאים לפתח את היכולות האתלטיות שלהם. עובד עם ספורטאים מכל ענפי הספורט, ומשלב שיפור ביצועים, שיקום והתאוששות תחת קורת גג אחת."
+      },
+      "logo": "logo_vertex.png",
+      "alt": "Vertex",
+      "url": "https://www.instagram.com/vertex.sportscenter/",
+      "speaker": "Amit Lavi — CEO",
+      "video": "סרטונים/vertex.mp4",
+      "session": {
+        "cohort": 3,
+        "n": 4
+      }
+    },
+    {
+      "key": "marquee",
+      "card": {
+        "en": "Marquee",
+        "he": "Marquee"
+      },
+      "name": {
+        "en": "Marquee",
+        "he": "Marquee"
+      },
+      "desc": {
+        "en": "Platform combining artificial intelligence and data analysis to help professional sports clubs with player scouting, squad building and data-driven strategic decisions. Turns match and market data into decision-ready shortlists, scout reports and tactical intelligence in seconds.",
+        "he": "פלטפורמה המשלבת בינה מלאכותית וניתוח נתונים כדי לסייע למועדוני ספורט מקצועיים באיתור שחקנים, בניית סגלים וקבלת החלטות אסטרטגיות מבוססות דאטה. הופכת נתוני משחק ושוק לרשימות מועמדים, דוחות סקאוטינג ואינטליגנציה טקטית תוך שניות."
+      },
+      "logo": "logo_marquee.svg",
+      "alt": "Marquee",
+      "url": "https://themarquee.ai",
+      "speaker": "Dean Bracha — Co-Founder &amp; CEO",
+      "video": "סרטונים/marquee.mp4",
+      "session": {
+        "cohort": 3,
+        "n": 5
+      }
+    },
+    {
+      "key": "movement",
+      "card": {
+        "en": "Movement",
+        "he": "Movement"
+      },
+      "name": {
+        "en": "Movement Group",
+        "he": "Movement Group"
+      },
+      "desc": {
+        "en": "Wellness and preventive-medicine group operating through four divisions: management and marketplace platforms for the fitness industry, digital wellbeing programmes for employers and insurers, advanced medical services, and retail. Its apps connect millions of users in Israel and abroad with thousands of facilities and practitioners, and its wellbeing technology is protected by 51 patents.",
+        "he": "קבוצת וולנס ורפואה מונעת הפועלת בארבע חטיבות: פלטפורמות ניהול ואפליקציות מרקטפלייס לתעשיית הכושר, תוכניות בריאות דיגיטליות למעסיקים ולחברות ביטוח, שירותי רפואה מתקדמים, וקמעונאות. האפליקציות שלה מחברות מיליוני משתמשים בישראל ובעולם לאלפי מתקנים ואנשי מקצוע, וטכנולוגיית הוולביינג שלה מוגנת ב-51 פטנטים."
+      },
+      "logo": "logo_movement.svg",
+      "alt": "Movement",
+      "url": "https://movement-group.com/en/",
+      "speaker": "Eli Dahan — Chairman &amp; CEO",
+      "video": "סרטונים/movement.mp4",
+      "session": {
+        "cohort": 3,
+        "n": 7
+      }
+    }
+  ],
+  "_session": "Which syllabus session the published video came from. null = predates the tracked syllabus; a later session with that company is then reported as a REPEAT for a human to decide."
+}
